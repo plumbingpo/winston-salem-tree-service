@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://winston-salemtreeservice.com/sitemap.xml
